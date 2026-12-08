@@ -11,9 +11,10 @@ export const site: SiteConfig = {
   theme: {
     preset: "catering-events",
     colors: { accent: "#c8373f" },
+    wordmark: "display",
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: false,
+  showNameWithLogo: true,
 
   hero: {
     eyebrow: "Catering and table setups in Toronto",
