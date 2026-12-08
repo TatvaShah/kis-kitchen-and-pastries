@@ -2,6 +2,7 @@ import type { SiteConfig } from "@/lib/types";
 
 export const site: SiteConfig = {
   name: "KIS Kitchen and Pastries",
+  shortName: "KIS Kitchen",
   tagline: "Catering and styled dessert and food table setups for birthdays and milestones in Toronto.",
   category: "Catering and dessert table setups",
   schemaType: "FoodEstablishment",
